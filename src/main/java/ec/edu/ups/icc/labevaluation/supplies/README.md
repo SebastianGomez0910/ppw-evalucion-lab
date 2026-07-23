@@ -9,6 +9,7 @@ Estructura esperada:
 ```text
 supplies/
 ├── controllers
+
 ├── dtos
 ├── entities
 ├── exceptions
